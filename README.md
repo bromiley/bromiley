@@ -36,6 +36,7 @@ I teach incident command for SANS (LDR553: Cyber Incident Management), write SAN
 | [SANS Cyber Defense Initiative 2026](https://www.sans.org/cyber-security-training-events/cyber-defense-initiative-2026) | Washington + Virtual | Dec 14, 2026 |
 | [SANS Las Vegas 2027](https://www.sans.org/cyber-security-training-events/las-vegas-2027) | Las Vegas + Virtual | Feb 22, 2027 |
 | [SANS Amsterdam May 2027](https://www.sans.org/cyber-security-training-events/amsterdam-may-2027) | Amsterdam | May 10, 2027 |
+| [SANS Rocky Mountain 2027](https://www.sans.org/cyber-security-training-events/rocky-mountain-2027) | Denver + Virtual | Jul 26, 2027 |
 <!-- SANS:TEACHING:END -->
 
 Live schedule: [SANS instructor profile](https://www.sans.org/profiles/matt-bromiley)
